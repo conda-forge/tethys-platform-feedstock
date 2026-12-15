@@ -1,6 +1,5 @@
 {% set name = "tethys-platform" %}
-{% set version = "4.6.1" %}
-{% set python_min = "3.10.*" %}
+{% set version = "4.7.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://github.com/tethysplatform/tethys/archive/refs/tags/{{ version }}.tar.gz
-  sha256: b1bb19ef948ba046b1dfce7ba78d6850e48bb115be7f9fadd286b3280da0a7b9
+  sha256: fb9135c6244e703fac19d8cf668d1ae20f5c836f1b807dc9e72b98e021ba1755
 
 build:
   noarch: python
@@ -61,6 +60,7 @@ requirements:
     - django-json-widget
     - djangorestframework
     - djangorestframework_simplejwt
+    - django-fernet-encrypted-fields
     - PyShp
     - docker-py
     - conda
