@@ -1,5 +1,5 @@
 {% set name = "tethys-platform" %}
-{% set version = "4.7.0" %}
+{% set version = "4.7.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/tethysplatform/tethys/archive/refs/tags/{{ version }}.tar.gz
-  sha256: fb9135c6244e703fac19d8cf668d1ae20f5c836f1b807dc9e72b98e021ba1755
+  sha256: 74d82ba70a309c8157151520250d7e5c8895bde2591501b7dab76b9a6a9a9746
 
 build:
   noarch: python
